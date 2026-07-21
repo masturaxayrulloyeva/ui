@@ -97,32 +97,50 @@ const Jobs = () => {
           1. HERO: ВАКАНСИИ
           ========================================================================= */}
       <section className="max-w-7xl mx-auto px-3 sm:px-4 pt-5 sm:pt-6 pb-10 sm:pb-12">
-        <div className="relative bg-[#4d8a9c] rounded-[24px] sm:rounded-[32px] overflow-hidden px-6 sm:px-10 py-8 sm:py-10 flex flex-col md:flex-row items-center gap-6 md:gap-10">
-          <div className="flex-1 text-white space-y-4 text-center md:text-left w-full">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-wide">
-              Вакансии
-            </h1>
-            <p className="text-xs sm:text-sm leading-relaxed max-w-md mx-auto md:mx-0 opacity-95">
-              Тестовый текст длиной в несколько строк для понимания его размещения. Текст содержит краткую информацию о назначении страницы и ее содержимом для улучшения навигации пользователя по сайту
-            </p>
-          </div>
+        {/* =========================================================================
+    HERO BANNER - ВАКАНСИИ (Aniq Pixel-Perfect Variant)
+    ========================================================================= */}
+        <div className="max-w-7xl mx-auto px-4 pt-12 pb-6">
+          {/* Asosiy Banner Box */}
+          <div className="relative bg-[#48828F] rounded-[32px] sm:rounded-[40px] px-6 sm:px-12 py-10 sm:py-14 min-h-[300px] flex items-center">
 
-          <div className="flex-1 flex justify-center md:justify-end w-full max-w-xs md:max-w-sm">
-            <img
-              src="/assets/jobs/hero-specialist.png"
-              alt="Сотрудник компании"
-              className="w-full h-auto object-contain"
-            />
+            {/* Chap tomondagi matnlar bloki */}
+            <div className="w-full md:w-2/3 lg:w-1/2 text-white space-y-4 z-10">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-wider font-heading">
+                Вакансии
+              </h1>
+              <p className="text-xs sm:text-sm md:text-base leading-relaxed opacity-95 max-w-lg font-medium">
+                Тестовый текст длиной в несколько строк для понимания его размещения. Текст содержит краткую информацию о назначении страницы и ее содержимом для улучшения навигации пользователя по сайту.
+              </p>
+            </div>
+
+            {/* O'ng tomondagi Rasm (To'g'ri joylashuv va tepaga pop-out) */}
+            <div className="hidden md:block absolute bottom-0 right-4 lg:right-12 z-20 pointer-events-none">
+              <img
+                src="./public/n-u5.png"
+                alt="Сотрудник компании"
+                className="h-[360px] lg:h-[420px] w-auto object-contain object-bottom"
+              />
+            </div>
+
+            {/* Mobil versiya uchun rasm (Ekran 768px dan kichik bo'lganda) */}
+            <div className="block md:hidden mt-6 w-full flex justify-center">
+              <img
+                src="./public/n-u5.png"
+                alt="Сотрудник компании"
+                className="h-[250px] w-auto object-contain"
+              />
+            </div>
+
           </div>
         </div>
-
         {/* Rasm + statistikalar */}
         <div className="mt-8 sm:mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-center">
           <div className="relative w-full aspect-[4/3] max-w-md mx-auto lg:mx-0">
             <div className="absolute inset-0 -translate-x-3 -translate-y-3 bg-[#4d8a9c] rounded-2xl" />
             <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-lg">
               <img
-                src="/assets/jobs/team-doctors.jpg"
+                src="./public/o-n1.png"
                 alt="Команда специалистов"
                 className="w-full h-full object-cover object-center"
               />
@@ -193,11 +211,10 @@ const Jobs = () => {
             <button
               key={i}
               onClick={() => setActiveCategory(i)}
-              className={`px-4 sm:px-6 py-2.5 sm:py-3 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider transition whitespace-nowrap ${
-                activeCategory === i
-                  ? "bg-[#2C5261] text-white shadow-md"
-                  : "bg-gray-100 text-gray-500 hover:bg-gray-200"
-              }`}
+              className={`px-4 sm:px-6 py-2.5 sm:py-3 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider transition whitespace-nowrap ${activeCategory === i
+                ? "bg-[#2C5261] text-white shadow-md"
+                : "bg-gray-100 text-gray-500 hover:bg-gray-200"
+                }`}
             >
               {c}
             </button>

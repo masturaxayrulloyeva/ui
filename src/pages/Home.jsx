@@ -6,19 +6,19 @@ import { useState } from "react";
 
 const services = [
   {
-    img: "/assets/services/med-cabinet.jpg",
+    img: "./public/n-u1.jpg",
     title: "Предрейсовый медицинский осмотр в лицензированном медицинском кабинете",
   },
   {
-    img: "/assets/services/mobile-point.jpg",
+    img: "./public/n-u2.jpg",
     title: "Предрейсовый осмотр передвижным пунктом на территории заказчика",
   },
   {
-    img: "/assets/services/telemed.jpg",
+    img: "./public/n-u3.jpg",
     title: "Бесконтактное прохождение медицинского осмотра (телемедицина)",
   },
   {
-    img: "/assets/services/e-waybill.jpg",
+    img: "./public/n-u4.jpg",
     title: "Электронный путевой лист",
   },
 ];
@@ -118,7 +118,7 @@ const competitorRows = [
   { text: "Активно ведем просветительский Ютуб-канал, обучаем водителей", us: true, comp: false },
 ];
 
-const partners = ["Газпром", "METRO", "CARGLASS", "Parmalat"];
+// const partners = ["Газпром", "METRO", "CARGLASS", "Parmalat"];
 
 const reviews = [
   {
@@ -164,6 +164,8 @@ const Mark = ({ value }) => {
   return <span className="text-[10px] sm:text-xs text-gray-400 whitespace-nowrap">{value}</span>;
 };
 
+
+
 /* =========================================================================
    ASOSIY KOMPONENT
    ========================================================================= */
@@ -179,76 +181,90 @@ const Home = () => {
       {/* =========================================================================
           1. HERO SECTION
           ========================================================================= */}
-      <section className="max-w-7xl mx-auto px-3 xs:px-4 pt-5 sm:pt-6 pb-10 sm:pb-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+      <section className="relative max-w-7xl mx-auto px-4 pt-8 pb-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center overflow-hidden">
 
-        <div className="order-2 lg:order-1 lg:col-span-7 space-y-5 sm:space-y-6 w-full min-w-0">
+        {/* Chap tomondagi matnlar qismi */}
+        <div className="order-2 lg:order-1 lg:col-span-7 space-y-6 w-full min-w-0">
 
-          <h1 className="text-lg xs:text-xl sm:text-2xl md:text-[34px] font-black uppercase text-[#2C5261] leading-tight tracking-wide break-words">
+          <h1 className="text-2xl sm:text-3xl md:text-[36px] font-black uppercase text-[#2C5261] leading-[1.15] tracking-tight">
             Бесконтактное (удаленное) прохождение предрейсового осмотра, контроль передвижными пунктами и оформление электронного путевого листа{" "}
             <span className="text-[#6B1D24]">по специальным тарифам</span>
           </h1>
 
-          <p className="text-xs sm:text-sm font-semibold text-gray-500">
+          <p className="text-sm font-medium text-gray-500">
             Все документы оформляются круглосуточно
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 sm:gap-x-6 gap-y-4 pt-2">
+          {/* 4 ta afzallik (Grid) */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-5 pt-2">
             <div className="flex items-start gap-3">
-              <span className="text-xl sm:text-2xl text-[#2C5261] mt-0.5 shrink-0">📋</span>
+              {/* SVG ikonka qo'yish kerak, emoji o'rniga */}
+              <div className="w-8 h-8 rounded-lg bg-[#2C5261] flex items-center justify-center shrink-0 text-white font-bold text-xs">
+                📄
+              </div>
               <div>
-                <p className="font-bold text-xs sm:text-sm">от 55 ₽/осмотр</p>
-                <p className="text-[11px] sm:text-xs text-gray-400">Для парков от 10 ТС</p>
+                <p className="font-bold text-sm text-gray-900">от 55 ₽/осмотр</p>
+                <p className="text-xs text-gray-400">Для парков от 10 ТС</p>
               </div>
             </div>
 
             <div className="flex items-start gap-3">
-              <span className="text-xl sm:text-2xl text-[#2C5261] mt-0.5 shrink-0">💳</span>
+              <div className="w-8 h-8 rounded-lg bg-[#2C5261] flex items-center justify-center shrink-0 text-white font-bold text-xs">
+                💳
+              </div>
               <div>
-                <p className="font-bold text-xs sm:text-sm">2000 ₽/мес</p>
-                <p className="text-[11px] sm:text-xs text-gray-400 leading-tight">
+                <p className="font-bold text-sm text-gray-900">2000 ₽/мес</p>
+                <p className="text-xs text-gray-400 leading-snug">
                   Стоимость за одно ТС, за медицинский и технический осмотр
                 </p>
               </div>
             </div>
 
             <div className="flex items-start gap-3">
-              <span className="text-xl sm:text-2xl text-[#2C5261] mt-0.5 shrink-0">🕒</span>
+              <div className="w-8 h-8 rounded-lg bg-[#2C5261] flex items-center justify-center shrink-0 text-white font-bold text-xs">
+                🕒
+              </div>
               <div>
-                <p className="font-bold text-xs sm:text-sm">3 минуты</p>
-                <p className="text-[11px] sm:text-xs text-gray-400">среднее время осмотра</p>
+                <p className="font-bold text-sm text-gray-900">3 минуты</p>
+                <p className="text-xs text-gray-400">среднее время осмотра</p>
               </div>
             </div>
 
             <div className="flex items-start gap-3">
-              <span className="text-xl sm:text-2xl text-[#2C5261] mt-0.5 shrink-0">📊</span>
+              <div className="w-8 h-8 rounded-lg bg-[#2C5261] flex items-center justify-center shrink-0 text-white font-bold text-xs">
+                📊
+              </div>
               <div>
-                <p className="font-bold text-xs sm:text-sm">от 55 ₽/осмотр</p>
-                <p className="text-[11px] sm:text-xs text-gray-400">Для парков от 10 ТС</p>
+                <p className="font-bold text-sm text-gray-900">от 55 ₽/осмотр</p>
+                <p className="text-xs text-gray-400">Для парков от 10 ТС</p>
               </div>
             </div>
           </div>
 
-          <div className="flex flex-col sm:flex-row gap-3 pt-4 w-full max-w-xl">
+          {/* Input va Button */}
+          <div className="flex flex-col sm:flex-row gap-3 pt-4 w-full">
             <input
               type="text"
               placeholder="+7 (___) ___-__-__"
-              className="border border-gray-400 rounded-full px-4 sm:px-6 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#2C5261] w-full sm:w-60 text-center min-w-0"
+              className="border border-gray-300 rounded-full px-6 py-3.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#2C5261] w-full sm:w-64 text-center placeholder-gray-400"
             />
-            <button className="bg-[#2C5261] hover:bg-[#1E3A45] text-white font-bold text-xs uppercase tracking-wider px-4 sm:px-8 py-3 rounded-full transition shadow-md w-full sm:w-auto whitespace-nowrap">
+            <button className="bg-[#2C5261] hover:bg-[#1E3A45] text-white font-bold text-xs uppercase tracking-wider px-8 py-3.5 rounded-full transition shadow-md w-full sm:w-auto whitespace-nowrap">
               Заказать консультацию
             </button>
           </div>
         </div>
 
+        {/* O'ng tomondagi tikka (vertical) Rasm qismi */}
         <div className="order-1 lg:order-2 lg:col-span-5 flex justify-center lg:justify-end w-full">
-          <div className="w-full max-w-\[480px] aspect-\[4/3] rounded-[20px] sm:rounded-\[32px] overflow-hidden shadow-xl border-4 border-white bg-gray-50">
+          <div className="w-full max-w-[420px] h-[520px] rounded-[24px] overflow-hidden shadow-2xl bg-gray-100">
             <img
-              src="https://rmaspecialvehicles.com/wp-content/uploads/2024/03/Ford-Life-Support-Ambulance-Van.jpg"
+              src="./image-1.jpg"
               alt="Скорая помощь"
               className="w-full h-full object-cover object-center"
             />
           </div>
         </div>
+
       </section>
 
       {/* =========================================================================
@@ -291,91 +307,138 @@ const Home = () => {
       </section>
 
       {/* =========================================================================
-          3. НАШИ УСЛУГИ
-          ========================================================================= */}
-      <section className="max-w-7xl mx-auto px-3 xs:px-4 py-12 sm:py-16">
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-black uppercase text-[#2C5261] text-center tracking-wide">
+    3. НАШИ УСЛУГИ (Pixel-Perfect Figma)
+    ========================================================================= */}
+      <section className="max-w-7xl mx-auto px-4 py-12 sm:py-16">
+        {/* Sarlavha */}
+        <h2 className="text-2xl sm:text-3xl md:text-[32px] font-black uppercase text-[#48828F] text-center tracking-wide font-heading">
           Наши услуги
         </h2>
 
-        <p className="mt-4 text-center text-xs sm:text-sm text-gray-500 max-w-3xl mx-auto leading-relaxed">
-          Мы владеем собственным передвижным пунктом медицинского освидетельствования. Чтобы пройти медицинский осмотр и получить необходимые документы, обращайтесь в компанию «ТехМедРейс».
-        </p>
-        <p className="mt-2 text-center text-xs sm:text-sm text-gray-500 max-w-3xl mx-auto leading-relaxed">
-          Вы можете пройти медицинский осмотр в нашем передвижном медицинском пункте на любой удобной для вас территории
-        </p>
+        {/* Subtitle / Tavsif */}
+        <div className="mt-4 space-y-1 text-center text-xs sm:text-sm text-gray-500 max-w-3xl mx-auto leading-relaxed">
+          <p>
+            Мы владеем собственным передвижным пунктом медицинского освидетельствования. Чтобы пройти медицинский осмотр и получить необходимые документы, обращайтесь в компанию «ТехМедРейс».
+          </p>
+          <p>
+            Вы можете пройти медицинский осмотр в нашем передвижном медицинском пункте на любой удобной для вас территории
+          </p>
+        </div>
 
-        <div className="mt-8 sm:mt-10 grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+        {/* Kartalar gridi */}
+        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((s, i) => (
-            <div key={i} className="flex flex-col">
-              <div className="w-full aspect-\[4/3] rounded-2xl overflow-hidden bg-gray-100">
-                <img src={s.img} alt={s.title} className="w-full h-full object-cover object-center" />
+            <div
+              key={i}
+              className="bg-white rounded-[24px] overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col justify-between border border-gray-100"
+            >
+              {/* Yuqori qism: Rasm va Matn */}
+              <div>
+                {/* Rasm konteyneri */}
+                <div className="w-full h-[200px] sm:h-[220px] overflow-hidden bg-gray-50">
+                  <img
+                    src={s.img}
+                    alt={s.title}
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+
+                {/* Sarlavha matni */}
+                <div className="p-5 pb-2">
+                  <h3 className="text-xs sm:text-sm font-bold text-gray-800 leading-snug">
+                    {s.title}
+                  </h3>
+                </div>
               </div>
-              <p className="mt-4 text-xs sm:text-sm font-semibold leading-snug min-h-\[3.5rem]">{s.title}</p>
-              <a href="#" className="mt-2 text-xs sm:text-sm font-bold text-[#4d8a9c] hover:text-[#2C5261] transition">
-                Подробнее
-              </a>
+
+              {/* Pastki qism: Podrobnee havolasi */}
+              <div className="p-5 pt-0 mt-auto">
+                <a
+                  href="#"
+                  className="inline-block text-xs sm:text-sm font-semibold text-[#48828F] hover:text-[#2C5261] transition-colors"
+                >
+                  Подробнее
+                </a>
+              </div>
             </div>
           ))}
         </div>
       </section>
 
       {/* =========================================================================
-          4. CTA: ПОЛУЧИ РАСЧЕТ СТОИМОСТИ ЗА 5 МИНУТ
-          ========================================================================= */}
-      <section className="max-w-7xl mx-auto px-3 xs:px-4 pb-4 sm:pb-6">
-        <div className="relative bg-[#4d8a9c] rounded-\[24px] sm:rounded-\[32px] overflow-hidden px-6 sm:px-10 py-8 sm:py-10 flex flex-col md:flex-row items-center gap-6 md:gap-10">
-          <div className="flex-1 text-white space-y-4 text-center md:text-left w-full">
-            <h3 className="text-lg sm:text-xl md:text-2xl font-black uppercase leading-snug">
+    4. CTA: ПОЛУЧИ РАСЧЕТ СТОИМОСТИ (Pastga tushib ketishsiz yechim)
+    ========================================================================= */}
+      <section className="max-w-7xl mx-auto px-4 my-16">
+        {/* Asosiy konteyner */}
+        <div className="relative bg-[#48828F] rounded-[36px] sm:rounded-[44px] px-6 sm:px-12 py-8 sm:py-12">
+
+          {/* Chap tomondagi matnlar */}
+          <div className="w-full lg:w-2/3 text-white space-y-4 z-10 relative">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-black uppercase leading-tight font-heading tracking-wide">
               Получи расчет стоимости за 5 минут
             </h3>
-            <p className="font-bold text-xs sm:text-sm uppercase">
+
+            <p className="font-bold text-xs sm:text-sm uppercase tracking-wide opacity-90">
               Наш специалист поможет вам и расскажет:
             </p>
-            <ul className="text-xs sm:text-sm space-y-1 list-disc list-inside text-left inline-block">
+
+            <ul className="text-xs sm:text-sm space-y-2 list-disc list-inside opacity-95 pt-1 font-medium">
               <li>Как сэкономить на осмотре</li>
               <li>Сориентирует по цене и срокам</li>
               <li>Расскажет о всех выгодных предложениях в нашей компании</li>
             </ul>
-            <div className="flex flex-col sm:flex-row gap-3 pt-2 max-w-md mx-auto md:mx-0">
+
+            {/* Input va Button */}
+            <div className="flex flex-col sm:flex-row gap-3 pt-4 w-full max-w-md">
               <input
                 type="text"
                 placeholder="+7 (___) ___-__-__"
-                className="border border-white/40 bg-white/10 placeholder-white\/70 rounded-full px-4 sm:px-6 py-3 text-sm text-white focus:outline-none focus:ring-2 focus:ring-white w-full sm:w-60 text-center min-w-0"
+                className="bg-white text-gray-800 placeholder-gray-400 rounded-full px-6 py-3.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#1E3A45] w-full sm:w-60 text-center font-medium shadow-inner"
               />
-              <button className="bg-[#1E3A45] hover:bg-[#16292f] text-white font-bold text-xs uppercase tracking-wider px-4 sm:px-8 py-3 rounded-full transition shadow-md w-full sm:w-auto whitespace-nowrap">
+              <button className="bg-[#2C5261] hover:bg-[#1E3A45] text-white font-heading font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition shadow-lg w-full sm:w-auto whitespace-nowrap">
                 Заказать консультацию
               </button>
             </div>
           </div>
 
-          <div className="flex-1 flex justify-center md:justify-end w-full max-w-xs md:max-w-sm">
+          {/* O'ng tomondagi rasm - Absolute va aniq positsiya bilan */}
+          <div className="hidden lg:block absolute bottom-0 right-4 sm:right-8 w-[380px] xl:w-[420px] pointer-events-none">
             <img
-              src="/assets/doctor-thumbs-up.png"
-              alt="Специалист даёт консультацию"
-              className="w-full h-auto object-contain"
+              src="./public/n-u5.png"
+              alt="Специалист"
+              className="w-full h-auto object-contain -mb-1 transform translate-y-[-10%]"
             />
           </div>
+
         </div>
       </section>
 
       {/* =========================================================================
-          5. 6 ПРИЧИН ОБРАТИТЬСЯ К НАМ
-          ========================================================================= */}
-      <section className="max-w-7xl mx-auto px-3 xs:px-4 py-12 sm:py-16">
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-black uppercase text-[#2C5261] text-center tracking-wide">
+    5. 6 ПРИЧИН ОБРАТИТЬСЯ К НАМ (Pixel-Perfect)
+    ========================================================================= */}
+      <section className="max-w-7xl mx-auto px-4 py-12 sm:py-16">
+        {/* Sarlavha - Figma font va rangida */}
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase text-[#2C5261] text-center tracking-widest font-heading mb-10 sm:mb-14">
           6 причин обратиться к нам
         </h2>
 
-        <div className="mt-8 sm:mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        {/* 6 ta sabab grid ro'yxati */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-8 max-w-5xl mx-auto">
           {reasons.map((r, i) => (
-            <div key={i} className="flex items-start gap-4">
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#2C5261] text-white flex items-center justify-center text-base sm:text-lg shrink-0">
+            <div key={i} className="flex items-start gap-4 sm:gap-5">
+              {/* Ikonka bloki */}
+              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#2C5261] text-white flex items-center justify-center text-lg sm:text-xl shrink-0 shadow-md">
                 {r.icon}
               </div>
-              <div>
-                <h4 className="text-xs sm:text-sm font-black uppercase text-[#2C5261]">{r.title}</h4>
-                <p className="mt-1 text-xs sm:text-sm text-gray-500 leading-relaxed">{r.text}</p>
+
+              {/* Matn qismi */}
+              <div className="space-y-1">
+                <h4 className="text-xs sm:text-sm font-black uppercase text-[#2C5261] tracking-wide font-heading leading-snug">
+                  {r.title}
+                </h4>
+                <p className="text-xs sm:text-sm text-gray-500 leading-relaxed font-normal">
+                  {r.text}
+                </p>
               </div>
             </div>
           ))}
@@ -425,9 +488,8 @@ const Home = () => {
                 {priceColumns.map((c, i) => (
                   <td key={i} className="pt-6 text-center">
                     <button
-                      className={`px-5 sm:px-6 py-3 rounded-full text-white font-bold text-[10px] sm:text-xs uppercase tracking-wider whitespace-nowrap ${
-                        i === 1 ? "bg-[#4d8a9c]" : "bg-[#2C5261]"
-                      }`}
+                      className={`px-5 sm:px-6 py-3 rounded-full text-white font-bold text-[10px] sm:text-xs uppercase tracking-wider whitespace-nowrap ${i === 1 ? "bg-[#4d8a9c]" : "bg-[#2C5261]"
+                        }`}
                     >
                       {c.price}
                     </button>
@@ -466,7 +528,7 @@ const Home = () => {
         <div className="mt-8 sm:mt-10 flex flex-col md:flex-row items-center gap-6 md:gap-8">
           <div className="w-full md:w-2/5 aspect-\[4/3] rounded-2xl overflow-hidden bg-gray-100 shadow-lg">
             <img
-              src="/assets/vans-fleet.jpg"
+              src="./public/n-u6.png"
               alt="Автопарк передвижных пунктов"
               className="w-full h-full object-cover object-center"
             />
@@ -479,6 +541,90 @@ const Home = () => {
               Приезжаем в любой населенный пункт находящийся в СПБ и Лен области. Осмотры проводятся на вашей территории передвижным пунктом предрейсового медицинского и технического осмотра или в нашем лицензированном медицинском кабинете
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
+    11. FAQ (Pixel-Perfect)
+    ========================================================================= */}
+      <section className="max-w-7xl mx-auto px-4 py-12 sm:py-16">
+        {/* Sarlavha */}
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase text-[#2C5261] text-center tracking-widest font-heading mb-10 sm:mb-12">
+          Часто задаваемые вопросы
+        </h2>
+
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-start">
+
+          {/* Chap tomondagi Akkordeon (FAQ list) */}
+          <div className="lg:col-span-2 space-y-4">
+            {faqs.map((f, i) => {
+              const isOpen = openFaq === i;
+              return (
+                <div
+                  key={i}
+                  className="bg-white rounded-[24px] shadow-sm border border-gray-100 overflow-hidden transition-all duration-200"
+                >
+                  <button
+                    onClick={() => setOpenFaq(isOpen ? -1 : i)}
+                    className="w-full flex items-center justify-between gap-4 px-6 sm:px-8 py-5 sm:py-6 text-left focus:outline-none"
+                  >
+                    <span className="text-sm sm:text-base font-bold text-[#2C5261] font-heading tracking-wide">
+                      {f.q}
+                    </span>
+                    <span className="text-2xl text-[#2C5261] font-bold shrink-0 leading-none">
+                      {isOpen ? "−" : "+"}
+                    </span>
+                  </button>
+
+                  {isOpen && (
+                    <div className="px-6 sm:px-8 pb-6 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-50 pt-3">
+                      {Array.isArray(f.a) ? (
+                        <ul className="space-y-2 list-disc list-inside">
+                          {f.a.map((line, li) => (
+                            <li key={li}>{line}</li>
+                          ))}
+                        </ul>
+                      ) : (
+                        <p>{f.a}</p>
+                      )}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          {/* O'ng tomondagi Qayta Aloqa Formasi (Figma-dagidek oq inputlar bilan) */}
+          <div className="bg-[#48828F] rounded-[32px] p-6 sm:p-8 text-white shadow-lg">
+            <h4 className="font-black uppercase text-xl sm:text-2xl text-center font-heading tracking-wide">
+              Остались вопросы
+            </h4>
+            <p className="mt-2 text-xs sm:text-sm opacity-90 text-center font-medium leading-snug">
+              Оставьте свой вопрос и мы с Вами свяжемся
+            </p>
+
+            <div className="mt-6 space-y-3.5">
+              <input
+                type="text"
+                placeholder="+7 (___) ___-__-__"
+                className="w-full bg-white text-gray-800 placeholder-gray-400 rounded-full px-6 py-3.5 text-sm text-center font-medium focus:outline-none focus:ring-2 focus:ring-[#1E3A45] shadow-inner"
+              />
+              <input
+                type="email"
+                placeholder="Email"
+                className="w-full bg-white text-gray-800 placeholder-gray-400 rounded-full px-6 py-3.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#1E3A45] shadow-inner"
+              />
+              <textarea
+                placeholder="Ваш вопрос"
+                rows={4}
+                className="w-full bg-white text-gray-800 placeholder-gray-400 rounded-[24px] px-6 py-4 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#1E3A45] resize-none shadow-inner"
+              />
+              <button className="w-full bg-[#22434F] hover:bg-[#19333D] text-white font-heading font-bold text-xs uppercase tracking-wider py-4 rounded-full transition shadow-md mt-2">
+                Задать вопрос
+              </button>
+            </div>
+          </div>
+
         </div>
       </section>
 
@@ -533,216 +679,256 @@ const Home = () => {
       </section>
 
       {/* =========================================================================
-          9. О НАС + ЛИЦЕНЗИИ + ПАРТНЕРЫ
-          ========================================================================= */}
-      <section className="max-w-7xl mx-auto px-3 xs:px-4 py-12 sm:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 items-center">
-          <div>
-            <h2 className="text-xl sm:text-2xl md:text-3xl font-black uppercase text-[#2C5261] tracking-wide">
+    9. О НАС + ЛИЦЕНЗИИ + ПАРТНЕРЫ (Pixel-Perfect)
+    ========================================================================= */}
+      <section className="max-w-7xl mx-auto px-4 py-12 sm:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+
+          {/* Chap tomondagi matnlar */}
+          <div className="space-y-4">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase text-[#2C5261] tracking-widest font-heading">
               О нас
             </h2>
-            <div className="mt-4 space-y-4 text-xs sm:text-sm text-gray-500 leading-relaxed">
+
+            <div className="space-y-3.5 text-xs sm:text-sm text-gray-600 leading-relaxed font-medium pt-2">
               <p>Хотите быстро и качественно пройти предрейсовый медицинский осмотр?</p>
               <p>Тогда вы попали по адресу. Компания МедТехРейс работает с 2011 года, имеет большой опыт и положительные отзывы.</p>
               <p>В штате фирмы — высококвалифицированные медицинские специалисты с большим стажем. Они профессионально оценят состояние водителя и примут решение о том, стоит ли допускать сотрудника в рейс.</p>
               <p>Передвижной пункт предрейсового медицинского и технического осмотров оснащен современным оборудованием, что позволяет на месте проводить тестирования различного рода.</p>
             </div>
-            <button className="mt-6 bg-[#2C5261] hover:bg-[#1E3A45] text-white font-bold text-xs uppercase tracking-wider px-8 py-3 rounded-full transition shadow-md">
+
+            <button className="mt-4 bg-[#2C5261] hover:bg-[#1E3A45] text-white font-heading font-bold text-xs uppercase tracking-wider px-8 py-3.5 rounded-full transition shadow-md">
               Подробнее
             </button>
           </div>
 
-          <div>
-            <div className="relative flex items-center gap-3">
+          {/* O'ng tomondagi Licenziyalar Slider (Strelkalar ustida joylashgan) */}
+          <div className="flex flex-col items-center">
+            {/* Slider Konteyneri */}
+            <div className="relative w-full px-4 sm:px-6">
+
+              {/* Chap Strelka (Absolute) */}
               <button
                 onClick={() => setCertIndex((i) => Math.max(0, i - 1))}
-                className="hidden sm:flex w-9 h-9 rounded-full bg-[#2C5261] text-white items-center justify-center shrink-0"
-                aria-label="Предыдущий сертификат"
+                className="absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#48828F] hover:bg-[#2C5261] text-white flex items-center justify-center transition shadow-lg focus:outline-none"
+                aria-label="Previous"
               >
-                ‹
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M15 19l-7-7 7-7" />
+                </svg>
               </button>
-              <div className="flex-1 grid grid-cols-2 gap-4">
-                <div className="aspect-\[3/4] rounded-xl overflow-hidden bg-gray-100 border border-gray-200">
-                  <img src="/assets/certificates/cert-1.jpg" alt="Свидетельство о поверке" className="w-full h-full object-cover" />
+
+              {/* Rasmlar (2 ta licenziya) */}
+              <div className="grid grid-cols-2 gap-3 sm:gap-4">
+                <div className="rounded-[20px] overflow-hidden shadow-sm border border-gray-100 bg-white aspect-[3/4]">
+                  <img
+                    src="./public/n-u7.png"
+                    alt="Свидетельство 1"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-                <div className="aspect-\[3/4] rounded-xl overflow-hidden bg-gray-100 border border-gray-200">
-                  <img src="/assets/certificates/cert-2.jpg" alt="Свидетельство о поверке" className="w-full h-full object-cover" />
+                <div className="rounded-[20px] overflow-hidden shadow-sm border border-gray-100 bg-white aspect-[3/4]">
+                  <img
+                    src="./public/n-u8.png"
+                    alt="Свидетельство 2"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               </div>
+
+              {/* O'ng Strelka (Absolute) */}
               <button
                 onClick={() => setCertIndex((i) => i + 1)}
-                className="hidden sm:flex w-9 h-9 rounded-full bg-[#2C5261] text-white items-center justify-center shrink-0"
-                aria-label="Следующий сертификат"
+                className="absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#48828F] hover:bg-[#2C5261] text-white flex items-center justify-center transition shadow-lg focus:outline-none"
+                aria-label="Next"
               >
-                ›
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 5l7 7-7 7" />
+                </svg>
               </button>
+
             </div>
-            <a href="#" className="mt-4 block text-center text-xs sm:text-sm font-bold text-[#4d8a9c] hover:text-[#2C5261] transition underline underline-offset-4">
+
+            {/* Link */}
+            <a
+              href="#"
+              className="mt-6 text-xs sm:text-sm font-bold text-[#48828F] hover:text-[#2C5261] uppercase tracking-wider font-heading underline underline-offset-4 transition"
+            >
               Посмотреть все лицензии
             </a>
           </div>
-        </div>
 
-        <div className="mt-12 sm:mt-16 pt-8 border-t border-gray-100 flex flex-wrap items-center justify-center gap-x-10 gap-y-6">
-          {partners.map((p, i) => (
-            <span key={i} className="text-gray-400 font-black uppercase text-base sm:text-lg tracking-wide grayscale opacity-80">
-              {p}
-            </span>
-          ))}
         </div>
       </section>
+
+      {/* =========================================================================
+      HAMKORLAR LOGOTIPLARI (Partners Logos)
+      ========================================================================= */}
+      {/* 
+      Eslatib o'tamiz: Figma-dan logotiplarni SVG yoki PNG qilib eksport qilib, 
+      public/partners/ papkasiga tashlang (masalan: gazprom.svg, metro.svg...)
+      */}
+      <div className="mt-12 sm:mt-16 pt-8 border-t border-gray-100">
+        <div className="flex flex-wrap items-center justify-center gap-8 sm:gap-12 md:gap-16 opacity-80">
+          {[
+            { name: "Газпром", src: "./public/h-1.png" },
+            { name: "METRO", src: "./public/h-2.png" },
+            { name: "Эмблема", src: "./public/h-3.png" },
+            { name: "Carglass", src: "./public/h-4.png" },
+            { name: "Parmalat", src: "./public/h-5.png" },
+            { name: "МВД", src: "./public/h-6.png" },
+          ].map((partner, index) => (
+            <div
+              key={index}
+              className="h-8 sm:h-10 md:h-12 flex items-center justify-center transition-all duration-300 hover:scale-105"
+            >
+              <img
+                src={partner.src}
+                alt={partner.name}
+                className="max-h-full w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
 
       {/* =========================================================================
           10. ОТЗЫВЫ + ПРОБЛЕМЫ КОТОРЫЕ МЫ РЕШАЕМ
           ========================================================================= */}
       <section className="max-w-7xl mx-auto px-3 xs:px-4 py-12 sm:py-16">
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-black uppercase text-[#2C5261] text-center tracking-wide">
-          Отзывы наших клиентов
-        </h2>
+        {/* =========================================================================
+    ОТЗЫВЫ НАШИХ КЛИЕНТОВ (Pixel-Perfect)
+    ========================================================================= */}
 
-        <div className="mt-4 flex justify-center gap-6 text-xs sm:text-sm font-bold">
-          <span className="text-[#2C5261] border-b-2 border-[#2C5261] pb-1">Яндекс</span>
-          <span className="text-gray-300">Благодарственные письма</span>
-        </div>
+        <section id="news" className="max-w-7xl mx-auto px-4 py-12 sm:py-16">
+          {/* Sarlavha */}
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase text-[#2C5261] text-center tracking-widest font-heading">
+            Отзывы наших клиентов
+          </h2>
 
-        <div className="mt-8 sm:mt-10 flex items-center gap-3 sm:gap-4">
-          <button
-            onClick={() => setReviewIndex((i) => Math.max(0, i - 1))}
-            className="hidden sm:flex w-9 h-9 rounded-full border border-gray-300 text-gray-400 items-center justify-center shrink-0"
-            aria-label="Предыдущий отзыв"
-          >
-            ‹
-          </button>
-
-          <div className="flex-1 grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-            {reviews.map((r, i) => (
-              <div key={i}>
-                <p className="font-black text-[#1E88C7]">{r.company}</p>
-                <p className="mt-2 text-xs sm:text-sm text-gray-500 leading-relaxed">{r.text}</p>
-                <p className="mt-3 text-[11px] sm:text-xs text-gray-400">{r.date}</p>
-              </div>
-            ))}
+          {/* Tablar (Яндекс / Благодарственные письма) */}
+          <div className="mt-3 flex justify-center gap-6 text-xs sm:text-sm font-bold uppercase tracking-wider font-heading">
+            <button className="text-[#2C5261] border-b-2 border-[#2C5261] pb-1 font-extrabold focus:outline-none">
+              Яндекс
+            </button>
+            <button className="text-gray-300 hover:text-gray-400 transition pb-1 focus:outline-none">
+              Благодарственные письма
+            </button>
           </div>
 
-          <button
-            onClick={() => setReviewIndex((i) => i + 1)}
-            className="hidden sm:flex w-9 h-9 rounded-full border border-gray-300 text-gray-400 items-center justify-center shrink-0"
-            aria-label="Следующий отзыв"
-          >
-            ›
-          </button>
-        </div>
+          {/* Slider qismi */}
+          <div className="mt-8 sm:mt-12 relative flex items-center justify-between gap-4 sm:gap-8">
+            {/* Chap Strelka */}
+            <button
+              onClick={() => setReviewIndex((i) => Math.max(0, i - 1))}
+              className="text-gray-400 hover:text-[#2C5261] transition text-2xl sm:text-3xl font-light px-2 shrink-0 focus:outline-none"
+              aria-label="Предыдущий отзыв"
+            >
+              ‹
+            </button>
 
-        <h3 className="mt-16 sm:mt-20 text-lg sm:text-xl md:text-2xl font-black uppercase text-[#2C5261] text-center tracking-wide">
-          Проблемы которые мы решаем
-        </h3>
+            {/* Otziv kartochkalari */}
+            <div className="flex-1 grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
+              {reviews.map((r, i) => (
+                <div key={i} className="flex flex-col items-start space-y-3">
+                  {/* Kompaniya Logotipi (Oddiy matn o'rniga rasm) */}
+                  <img
+                    src="./public/h-1.png"
+                    alt="Logo"
+                    className="h-8 sm:h-10 w-auto object-contain mb-1"
+                  />
 
-        <div className="mt-8 sm:mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-center">
-          <div className="relative w-full aspect-\[4/3] max-w-md mx-auto lg:mx-0">
-            <div className="absolute inset-0 translate-x-3 translate-y-3 bg-[#4d8a9c] rounded-2xl" />
-            <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-lg">
-              <img src="/assets/vans-fleet-2.jpg" alt="Автопарк ТехМедРейс" className="w-full h-full object-cover object-center" />
-            </div>
-          </div>
+                  {/* Matn */}
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-normal">
+                    {r.text}
+                  </p>
 
-          <div className="space-y-6">
-            <ul className="space-y-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
-              <li className="flex gap-2">
-                <span className="text-[#2C5261]">•</span>
-                Проблемы с ГИБДД и другими инспекциями, которые возникают на дороге или во время проверок
-              </li>
-              <li className="flex gap-2">
-                <span className="text-[#2C5261]">•</span>
-                Организуем безупречный документооборот — спасаем вашего бухгалтера!
-              </li>
-              <li className="flex gap-2">
-                <span className="text-[#2C5261]">•</span>
-                Надежно защищаем от крупных штрафов, выплат ущербов
-              </li>
-            </ul>
-
-            <div className="bg-[#4d8a9c] rounded-2xl p-5 sm:p-6 text-white">
-              <h4 className="font-black uppercase text-sm sm:text-base">Остались вопросы</h4>
-              <p className="mt-1 text-xs sm:text-sm opacity-90">Оставьте заявку и мы с Вами свяжемся</p>
-              <div className="mt-4 flex flex-col sm:flex-row gap-3">
-                <input
-                  type="text"
-                  placeholder="+7 (___) ___-__-__"
-                  className="border border-white/40 bg-white/10 placeholder-white/70 rounded-full px-4 sm:px-6 py-3 text-sm text-white focus:outline-none focus:ring-2 focus:ring-white w-full sm:w-52 text-center min-w-0"
-                />
-                <button className="bg-[#1E3A45] hover:bg-[#16292f] text-white font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-full transition shadow-md w-full sm:w-auto whitespace-nowrap">
-                  Оставить заявку
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* =========================================================================
-          11. FAQ
-          ========================================================================= */}
-      <section className="max-w-7xl mx-auto px-3 xs:px-4 py-12 sm:py-16">
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-black uppercase text-[#2C5261] text-center tracking-wide">
-          Часто задаваемые вопросы
-        </h2>
-
-        <div className="mt-8 sm:mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
-          <div className="lg:col-span-2 space-y-3">
-            {faqs.map((f, i) => {
-              const isOpen = openFaq === i;
-              return (
-                <div key={i} className="bg-gray-50 rounded-2xl overflow-hidden">
-                  <button
-                    onClick={() => setOpenFaq(isOpen ? -1 : i)}
-                    className="w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left"
-                  >
-                    <span className="text-xs sm:text-sm font-bold text-slate-800">{f.q}</span>
-                    <span className="text-lg sm:text-xl text-[#2C5261] shrink-0">{isOpen ? "−" : "+"}</span>
-                  </button>
-                  {isOpen && (
-                    <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-xs sm:text-sm text-gray-500 leading-relaxed">
-                      {Array.isArray(f.a) ? (
-                        <ul className="space-y-2 list-disc list-inside">
-                          {f.a.map((line, li) => (
-                            <li key={li}>{line}</li>
-                          ))}
-                        </ul>
-                      ) : (
-                        <p>{f.a}</p>
-                      )}
-                    </div>
-                  )}
+                  {/* Sana */}
+                  <p className="text-[11px] sm:text-xs text-gray-400 pt-1">
+                    {r.date}
+                  </p>
                 </div>
-              );
-            })}
-          </div>
-
-          <div className="bg-[#4d8a9c] rounded-2xl p-5 sm:p-6 text-white h-fit">
-            <h4 className="font-black uppercase text-sm sm:text-base">Остались вопросы</h4>
-            <p className="mt-1 text-xs sm:text-sm opacity-90">Оставьте свой вопрос и мы с Вами свяжемся</p>
-            <div className="mt-4 space-y-3">
-              <input
-                type="text"
-                placeholder="+7 (___) ___-__-__"
-                className="w-full border border-white/40 bg-white/10 placeholder-white\/70 rounded-full px-5 py-3 text-sm text-white focus:outline-none focus:ring-2 focus:ring-white text-center"
-              />
-              <input
-                type="email"
-                placeholder="Email"
-                className="w-full border border-white/40 bg-white/10 placeholder-white\/70 rounded-full px-5 py-3 text-sm text-white focus:outline-none focus:ring-2 focus:ring-white"
-              />
-              <textarea
-                placeholder="Ваш вопрос"
-                rows={4}
-                className="w-full border border-white/40 bg-white/10 placeholder-white\/70 rounded-2xl px-5 py-3 text-sm text-white focus:outline-none focus:ring-2 focus:ring-white resize-none"
-              />
-              <button className="w-full bg-[#1E3A45] hover:bg-[#16292f] text-white font-bold text-xs uppercase tracking-wider py-3 rounded-full transition shadow-md">
-                Задать вопрос
-              </button>
+              ))}
             </div>
+
+            {/* O'ng Strelka */}
+            <button
+              onClick={() => setReviewIndex((i) => i + 1)}
+              className="text-gray-400 hover:text-[#2C5261] transition text-2xl sm:text-3xl font-light px-2 shrink-0 focus:outline-none"
+              aria-label="Следующий отзыв"
+            >
+              ›
+            </button>
           </div>
-        </div>
+        </section>
+        {/* =========================================================================
+        ПРОБЛЕМЫ КОТОРЫЕ МЫ РЕШАЕМ (Pixel-Perfect)
+        ========================================================================= */}
+        <section id="faq" className="max-w-7xl mx-auto px-4 py-12 sm:py-16">
+          {/* Sarlavha */}
+          <h3 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase text-[#2C5261] text-center tracking-widest font-heading mb-10 sm:mb-12">
+            Проблемы которые мы решаем
+          </h3>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+
+            {/* Chap tomondagi Rasm (Background Offset bilan) */}
+            <div className="relative w-full max-w-lg mx-auto lg:mx-0 p-3 sm:p-4">
+              {/* Orqadagi Ko'k Fon (Offset) */}
+              <div className="absolute inset-0 top-0 left-0 w-[92%] h-[92%] bg-[#48828F] rounded-[24px]" />
+
+              {/* Asosiy Rasm */}
+              <div className="relative z-10 w-full aspect-[5/4] rounded-[24px] overflow-hidden shadow-md bg-white">
+                <img
+                  src="./public/last-img.png"
+                  alt="Автопарк ТехМедРейс"
+                  className="w-full h-full object-cover object-center"
+                />
+              </div>
+            </div>
+
+            {/* O'ng tomondagi Ro'yxat va Forma */}
+            <div className="space-y-6 sm:space-y-8">
+              {/* Muammolar ro'yxati */}
+              <ul className="space-y-3.5 text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
+                <li className="flex items-start gap-2.5">
+                  <span className="text-[#2C5261] font-bold text-base leading-none">•</span>
+                  <span>Проблемы с ГИБДД и другими инспекциями, которые возникают на дороге или во время проверок</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <span className="text-[#2C5261] font-bold text-base leading-none">•</span>
+                  <span>Организуем безупречный документооборот — спасаем вашего бухгалтера!</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <span className="text-[#2C5261] font-bold text-base leading-none">•</span>
+                  <span>Надежно защищаем от крупных штрафов, выплат ущербов</span>
+                </li>
+              </ul>
+
+              {/* Qayta Aloqa Bloki (Forma) */}
+              <div className="bg-[#48828F] rounded-[28px] p-6 sm:p-8 text-white shadow-lg">
+                <h4 className="font-black uppercase text-xl sm:text-2xl font-heading tracking-wide">
+                  Остались вопросы
+                </h4>
+                <p className="mt-1 text-xs sm:text-sm opacity-90 font-medium">
+                  Оставьте заявку и мы с Вами свяжемся
+                </p>
+
+                <div className="mt-5 flex flex-col sm:flex-row gap-3">
+                  <input
+                    type="text"
+                    placeholder="+7 (___) ___-__-__"
+                    className="w-full sm:flex-1 bg-white text-gray-800 placeholder-gray-400 rounded-full px-6 py-3.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#1E3A45] text-center sm:text-left shadow-inner"
+                  />
+                  <button className="w-full sm:w-auto bg-[#22434F] hover:bg-[#19333D] text-white font-heading font-bold text-xs uppercase tracking-wider px-8 py-3.5 rounded-full transition shadow-md whitespace-nowrap">
+                    Оставить заявку
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
       </section>
 
       {/* =========================================================================

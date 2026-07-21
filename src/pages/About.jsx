@@ -29,7 +29,7 @@ const About = () => {
           <div className="relative p-4">
             <div className="absolute inset-0 bg-[#4d8a9c] rounded-[24px] transform -rotate-2 -translate-x-2 -translate-y-2 opacity-20"></div>
             <img 
-              src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" 
+              src="./public/o-n1.png" 
               alt="Медицинские специалисты" 
               className="w-full h-auto rounded-[24px] shadow-lg relative z-10 object-cover aspect-[4/3]"
             />
@@ -81,7 +81,7 @@ const About = () => {
           </div>
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&w=800&q=80" 
+              src="./public/about-1.png" 
               alt="Служебный транспорт" 
               className="w-full h-auto rounded-[24px] shadow-md object-cover aspect-[16/10]"
             />
@@ -92,7 +92,7 @@ const About = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center md:flex-row-reverse">
           <div className="relative md:order-2">
             <img 
-              src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" 
+              src="./public/about-2.png" 
               alt="Фургоны на парковке" 
               className="w-full h-auto rounded-[24px] shadow-md object-cover aspect-[16/10]"
             />
@@ -110,6 +110,31 @@ const About = () => {
           </div>
         </div>
 
+        {/* Блок 3: Текст слева, фото справа */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div className="space-y-4 text-xs sm:text-sm text-gray-600 leading-relaxed">
+            <p className="font-bold text-slate-800 text-sm sm:text-base">
+              Хотите быстро и качественно пройти предрейсовый медицинский осмотр?
+            </p>
+            <p>
+              Тогда вы попали по адресу. Компания МедТехРейс работает с 2011 года, имеет большой опыт и положительные отзывы.
+            </p>
+            <p>
+              Передвижной пункт предрейсового медицинского и технического осмотра оснащен современным оборудованием, что позволяет на месте проводить тестирования различного рода. Компания оборудована самым большим собственным автопарком в городе.
+            </p>
+            <p className="italic text-[#2C5261]">
+              Самое приятное - это отсутствие очередей и стоимость осмотров. Качество обслуживания компании МедТехРейс на высшем уровне.
+            </p>
+          </div>
+          <div className="relative">
+            <img 
+              src="./public/about-3.png" 
+              alt="Служебный транспорт" 
+              className="w-full h-auto rounded-[24px] shadow-md object-cover aspect-[16/10]"
+            />
+          </div>
+        </div>
+
       </section>
 
       {/* =========================================================================
@@ -122,9 +147,9 @@ const About = () => {
           </h2>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=500&q=80" alt="Авто 1" className="w-full h-48 object-cover rounded-2xl shadow-sm" />
-            <img src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&fit=crop&w=500&q=80" alt="Авто 2" className="w-full h-48 object-cover rounded-2xl shadow-sm border-2 border-[#4d8a9c]" />
-            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=500&q=80" alt="Авто 3" className="w-full h-48 object-cover rounded-2xl shadow-sm" />
+            <img src="./public/about-6.png" alt="Авто 1" className="w-full h-48 object-cover rounded-2xl shadow-sm" />
+            <img src="./public/about-4.png" alt="Авто 2" className="w-full h-48 object-cover rounded-2xl shadow-sm border-2 border-[#4d8a9c]" />
+            <img src="./public/about-8.png" alt="Авто 3" className="w-full h-48 object-cover rounded-2xl shadow-sm" />
           </div>
         </div>
       </section>
@@ -197,6 +222,56 @@ const About = () => {
       </section>
 
       {/* =========================================================================
+        ПРОБЛЕМЫ КОТОРЫЕ МЫ РЕШАЕМ (Pixel-Perfect)
+        ========================================================================= */}
+        <section className="max-w-7xl mx-auto px-4 py-12 sm:py-16">
+          {/* Sarlavha */}
+          <h3 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase text-[#2C5261] text-center tracking-widest font-heading mb-10 sm:mb-12">
+            Проблемы которые мы решаем
+          </h3>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+
+            {/* Chap tomondagi Rasm (Background Offset bilan) */}
+            <div className="relative w-full max-w-lg mx-auto lg:mx-0 p-3 sm:p-4">
+              {/* Orqadagi Ko'k Fon (Offset) */}
+              <div className="absolute inset-0 top-0 left-0 w-[92%] h-[92%] bg-[#48828F] rounded-[24px]" />
+
+              {/* Asosiy Rasm */}
+              <div className="relative z-10 w-full aspect-[5/4] rounded-[24px] overflow-hidden shadow-md bg-white">
+                <img
+                  src="./public/last-img.png"
+                  alt="Автопарк ТехМедРейс"
+                  className="w-full h-full object-cover object-center"
+                />
+              </div>
+            </div>
+
+            {/* O'ng tomondagi Ro'yxat va Forma */}
+            <div className="space-y-6 sm:space-y-8">
+              {/* Muammolar ro'yxati */}
+              <ul className="space-y-3.5 text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
+                <li className="flex items-start gap-2.5">
+                  <span className="text-[#2C5261] font-bold text-base leading-none">•</span>
+                  <span>Проблемы с ГИБДД и другими инспекциями, которые возникают на дороге или во время проверок</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <span className="text-[#2C5261] font-bold text-base leading-none">•</span>
+                  <span>Организуем безупречный документооборот — спасаем вашего бухгалтера!</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <span className="text-[#2C5261] font-bold text-base leading-none">•</span>
+                  <span>Надежно защищаем от крупных штрафов, выплат ущербов</span>
+                </li>
+              </ul>
+
+              
+            </div>
+
+          </div>
+        </section>
+
+      {/* =========================================================================
           6. ЛИЦЕНЗИИ
           ========================================================================= */}
       <section className="bg-gray-50 py-12">
@@ -206,15 +281,15 @@ const About = () => {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
             <div className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100">
-              <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=400&q=80" alt="Лицензия 1" className="w-full h-64 object-cover rounded-lg mb-2" />
+              <img src="./public/s-1.png" alt="Лицензия 1" className="w-full h-64 object-cover rounded-lg mb-2" />
               <p className="text-xs font-bold text-gray-400">СВИДЕТЕЛЬСТВО № 784398</p>
             </div>
             <div className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100">
-              <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=400&q=80" alt="Лицензия 2" className="w-full h-64 object-cover rounded-lg mb-2" />
+              <img src="./public/s-2.png" alt="Лицензия 2" className="w-full h-64 object-cover rounded-lg mb-2" />
               <p className="text-xs font-bold text-gray-400">СВИДЕТЕЛЬСТВО № 768710</p>
             </div>
             <div className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100">
-              <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=400&q=80" alt="Лицензия 3" className="w-full h-64 object-cover rounded-lg mb-2" />
+              <img src="./public/s-3.png" alt="Лицензия 3" className="w-full h-64 object-cover rounded-lg mb-2" />
               <p className="text-xs font-bold text-gray-400">ЛИЦЕНЗИЯ № 78-01-004585</p>
             </div>
           </div>
@@ -233,7 +308,7 @@ const About = () => {
           {[1, 2, 3, 4].map((item) => (
             <div key={item} className="bg-white rounded-2xl p-4 shadow-md border border-gray-100 text-center space-y-3">
               <img 
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80" 
+                src="./public/about-7.png " 
                 alt="Печкуров Леонид" 
                 className="w-24 h-24 mx-auto rounded-full object-cover border-2 border-[#4d8a9c]"
               />
